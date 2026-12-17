@@ -30,7 +30,7 @@ prepare_data_publication=True ## exports data with clean file names and structur
 ### definition of output CRS and cell sizes. each item of targetgrids represents a combination of CRS, grid definiton, and cell size
 targetgrids=[]
 #################################################################################################################  GHS GRID MW 100m
-template_raster = r'.\templates\ghs-built-s_100m_2020_nl_template.tif'  #GHSL grid template  
+template_raster = r'.\ghs-built-s_100m_2020_nl_template.tif'  #GHSL grid template  
 surface_folder=r'.\hisdac_nl_gridded_ghsl100' #folder to store output tifs. will be created by script
 crs_grid = '+proj=moll +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' #crs def of template_raster    
 lry=5926700
@@ -41,7 +41,7 @@ crsname='mw' #a name tag to be used in output files
 output_cellsize=100 #set to resolution of output, must nest in template resolution
 targetgrids.append([template_raster,surface_folder,crs_grid,lry,lrx,ulx,uly,crsname,output_cellsize])  
 #################################################################################################################  GHS GRID MW 50m
-template_raster = r'.\templates\ghs-built-s_100m_2020_nl_template.tif' #GHSL grid template 
+template_raster = r'.\ghs-built-s_100m_2020_nl_template.tif' #GHSL grid template 
 surface_folder=r'.\hisdac_nl_gridded_ghsl50' #folder to store output tifs. will be created by script
 crs_grid = '+proj=moll +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs' #crs def of template_raster    
 lry=5926700
@@ -52,7 +52,7 @@ crsname='mw50' #a name tag to be used in output files
 output_cellsize=50 #set to resolution of output, must nest in template resolution
 targetgrids.append([template_raster,surface_folder,crs_grid,lry,lrx,ulx,uly,crsname,output_cellsize])  
 #################################################################################################################  LGN grid 100m
-template_raster = r'.\templates\LGN2023.tif' #LGN template, to be downloaded from https://doi.org/10.4121/5338c598-6b00-4ae8-9355-80651428a8e4
+template_raster = r'.\LGN2023.tif' #LGN template, to be downloaded from https://doi.org/10.4121/5338c598-6b00-4ae8-9355-80651428a8e4
 surface_folder=r'.\hisdac_nl_gridded_lgn100' #folder to store output tifs. will be created by script
 crs_grid = 28992 #crs def of template_raster    
 lry=300000
@@ -63,7 +63,7 @@ crsname='amersfoort' #a name tag to be used in output files
 output_cellsize=100 #set to resolution of output, must nest in template resolution
 targetgrids.append([template_raster,surface_folder,crs_grid,lry,lrx,ulx,uly,crsname,output_cellsize])  
 #################################################################################################################  LGN grid 50m
-template_raster = r'.\templates\LGN2023.tif' #LGN template, to be downloaded from https://doi.org/10.4121/5338c598-6b00-4ae8-9355-80651428a8e4
+template_raster = r'.\LGN2023.tif' #LGN template, to be downloaded from https://doi.org/10.4121/5338c598-6b00-4ae8-9355-80651428a8e4
 surface_folder=r'.\hisdac_nl_gridded_lgn50' #folder to store output tifs. will be created by script
 crs_grid = 28992 #crs def of template_raster    
 lry=300000
@@ -74,7 +74,7 @@ crsname='amersfoort' #a name tag to be used in output files
 output_cellsize=50 #set to resolution of output, must nest in template resolution
 targetgrids.append([template_raster,surface_folder,crs_grid,lry,lrx,ulx,uly,crsname,output_cellsize])      
 #################################################################################################################  GHS GRID MW 
-template_raster = r'.\templates\ESTAT_OBS-VALUE-T_2021_V1-0_nl_template.tif'  #eurostat population grid template  
+template_raster = r'.\ESTAT_OBS-VALUE-T_2021_V1-0_nl_template.tif'  #eurostat population grid template  
 surface_folder=r'.\hisdac_nl_gridded_eurostat100' #folder to store output tifs. will be created by script
 crs_grid = 3035
 ulx=3840464
@@ -85,7 +85,7 @@ crsname='eulaea' #a name tag to be used in output files
 output_cellsize=100 #set to resolution of output, must nest in template resolution
 targetgrids.append([template_raster,surface_folder,crs_grid,lry,lrx,ulx,uly,crsname,output_cellsize])       
 #################################################################################################################     
-template_raster = r'.\templates\ESTAT_OBS-VALUE-T_2021_V1-0_nl_template.tif' #eurostat population grid template     
+template_raster = r'.\ESTAT_OBS-VALUE-T_2021_V1-0_nl_template.tif' #eurostat population grid template     
 surface_folder=r'.\hisdac_nl_gridded_eurostat50' #folder to store output tifs. will be created by script
 crs_grid = 3035
 ulx=3840464
